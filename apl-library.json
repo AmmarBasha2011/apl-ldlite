@@ -1,0 +1,20 @@
+{
+  "name": "ldlite",
+  "package": "ldlite-rtr",
+  "version": "1.0.0",
+  "title": "مكتبة ldlite للغة APL",
+  "description": "مكتبة ldlite للغة APL. كلمات عربية للغة APL تلف حزمة ldlite.",
+  "entry": "ldlite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ldlite-rtr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ldlite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ldlite"
+}
