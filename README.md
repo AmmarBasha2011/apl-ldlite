@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة ldlite للغة APL
 
 مكتبة ldlite للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ldlite`.
